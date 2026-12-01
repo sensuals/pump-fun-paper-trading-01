@@ -37,7 +37,9 @@ reserves with the 95 bps protocol + 30 bps creator fees accounted for.
 
 Dev result on the kit dataset (24h, 2-3 Nov 2026): net PnL **+0.208 SOL**
 (return 2.08%), 388 fills over 194 coins, max drawdown 2.08%, guardrails
-met. Stress numbers come from `grade-local --stress` (see below).
+met. Stress (20 resampled copies of the dev window): median **+0.17 SOL**,
+p10 -0.46, p90 +0.32; 6 of 20 copies lost money; the dev score sits above
+13 of 20 copies.
 
 ```sh
 node cli/makefun.mjs grade-local --kit . --bot <this repo> --driver process
